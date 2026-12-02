@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joana Braga | Jornalista e comunicação corporativa</title>
+  <meta name="description" content="Portfólio de Joana Braga, jornalista com experiência em comunicação corporativa, assessoria de imprensa e conteúdo digital.">
+  <meta name="theme-color" content="#1f2b1e">
+
+  <!-- Pré-visualização do link no WhatsApp, LinkedIn e outras redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Joana Braga | Jornalista e comunicação corporativa">
+  <meta property="og:description" content="Assessoria de imprensa, redes sociais e conteúdo digital. Vem conferir o que eu já produzi.">
+  <meta property="og:image" content="img/compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="img/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="pular" href="#principal">Pular para o conteúdo</a>
+
+  <!-- MENU DO TOPO -->
+  <header class="menu" id="menu">
+    <a class="marca" href="#inicio">Joana Braga</a>
+    <nav aria-label="Seções do site">
+      <a href="#sobre">Sobre</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="principal">
+    <!-- CAPA (preenchida pelo arquivo js/site.js com os dados de js/dados.js) -->
+    <section class="capa" id="inicio" aria-label="Apresentação">
+      <!-- Moldura ornamental e estrelas, desenhadas em SVG pelo js/site.js -->
+      <div class="moldura-capa" aria-hidden="true"></div>
+      <div class="estrelas" id="estrelas" aria-hidden="true"></div>
+      <div class="conteudo grade">
+        <div class="texto-capa">
+          <h1 class="entra d1" id="capa-nome"></h1>
+          <p class="faco entra d2" id="capa-faco"></p>
+          <a class="botao entra d3" href="#sobre" id="capa-chamada"></a>
+        </div>
+        <div class="janela-capa entra d4">
+          <div class="janela"><img id="capa-foto" src="" alt=""></div>
+        </div>
+      </div>
+      <div class="xadrez" aria-hidden="true"></div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="secao sobre" id="sobre">
+      <div class="conteudo">
+        <div class="topo revela">
+          <div class="janela"><img id="sobre-foto" src="" alt="" loading="lazy"></div>
+          <div class="texto">
+            <div class="vinheta" aria-hidden="true"><span class="estrela"></span><span class="estrela"></span><span class="estrela"></span></div>
+            <h2>Prazer, Joana</h2>
+            <div id="sobre-texto"></div>
+            <div class="contatos" id="sobre-contatos"></div>
+          </div>
+        </div>
+        <div class="fichas">
+          <div class="ficha revela"><h3>Experiência</h3><ul class="linha-tempo" id="lista-experiencias"></ul></div>
+          <div class="ficha revela">
+            <h3>Formação</h3><ul class="linha-tempo" id="lista-formacao"></ul>
+            <h3 style="margin-top:40px">Línguas</h3><ul class="linha-tempo" id="lista-linguas"></ul>
+            <h3 style="margin-top:40px">Ferramentas e habilidades</h3><ul class="etiquetas" id="lista-habilidades"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PASTAS DE TRABALHO -->
+    <section class="secao trabalhos" id="trabalhos">
+      <div class="conteudo">
+        <div class="revela"><div class="vinheta" aria-hidden="true"><span class="estrela"></span><span class="estrela"></span><span class="estrela"></span></div><h2>Trabalhos</h2></div>
+        <p class="intro revela">Cada pasta reúne um lugar por onde passei ou um projeto meu. Clique para abrir e ver os conteúdos.</p>
+        <div class="pastas" id="pastas"></div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="secao contato" id="contato">
+      <div class="conteudo revela folha-contato">
+        <h2>Vamos conversar?</h2>
+        <p class="intro">Estou aberta a vagas em comunicação corporativa, assessoria de imprensa e conteúdo digital.</p>
+        <a class="email" id="contato-email" href="#"></a>
+        <div class="contatos" id="contato-links"></div>
+        <small>© <span id="ano"></span> Joana Braga</small>
+      </div>
+    </section>
+  </main>
+
+  <!-- PASTA ABERTA (aparece por cima da página) -->
+  <div class="painel" id="painel" role="dialog" aria-modal="true" aria-labelledby="painel-titulo">
+    <div class="barra">
+      <button class="botao contorno" id="painel-voltar" type="button">← Voltar aos trabalhos</button>
+    </div>
+    <div class="faixa" id="painel-faixa"></div>
+    <div class="conteudo" id="painel-conteudo"></div>
+  </div>
+
+  <!-- VISUALIZADOR DE FOTOS EM TELA CHEIA -->
+  <div class="visualizador" id="visualizador" role="dialog" aria-modal="true" aria-label="Visualizador de fotos">
+    <figure>
+      <img id="vis-img" src="" alt="">
+    </figure>
+    <figcaption id="vis-legenda" aria-live="polite"></figcaption>
+    <button class="fechar" id="vis-fechar" type="button" aria-label="Fechar">✕</button>
+    <button class="anterior" id="vis-anterior" type="button" aria-label="Foto anterior">←</button>
+    <button class="proxima" id="vis-proxima" type="button" aria-label="Próxima foto">→</button>
+  </div>
+
+  <script src="js/dados.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
